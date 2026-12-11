@@ -1,0 +1,376 @@
+:root {
+    --navy: #000080;
+    --text-light: #B0E0E6;
+    --bg: #778899;
+    --bg-dark: #25262A;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Montserrat', sans-serif;
+}
+
+body {
+    background-color: var(--bg);
+    color: white;
+    scroll-behavior: smooth;
+}
+
+/* ---------- NAVBAR ---------- */
+nav {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background-color: var(--bg-dark);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 10%;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.3);
+    z-index: 1000;
+}
+
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+}
+
+nav ul li a {
+    color: var(--text-light);
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+nav ul li a:hover {
+    color: var(--navy);
+}
+
+/* ---------- SECTIONS ---------- */
+section {
+    min-height: 100vh;
+    padding: 120px 10% 80px; /* Added more top padding to account for fixed navbar */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+h1, h2 {
+    color: var(--navy);
+    margin-bottom: 20px;
+}
+
+p {
+    color: var(--text-light);
+    line-height: 1.8;
+    font-size: 1.1rem;
+    max-width: 800px;
+}
+
+.primary {
+    color: var(--navy);
+}
+
+/* ---------- FOOTER ---------- */
+footer {
+    background-color: var(--bg-dark);
+    text-align: center;
+    padding: 15px;
+    color: var(--text-light);
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+}
+
+/* ---------- ABOUT PAGE SPECIFIC STYLES ---------- */
+#home {
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+    gap: 50px;
+    background: <img src="D:\Screenshots\Portfolio background.jpeg"> no-repeat center center/cover;
+    height: 100vh;
+}
+
+.home-content {
+    max-width: 600px;
+    text-align: left;
+}
+
+#first-name {
+    font-weight: 700;
+    font-size: 3.5rem;
+    color: var(--navy);
+    font-family: 'Montserrat', sans-serif;
+}
+
+#last-name {
+    font-weight: 500;
+    letter-spacing: 8px;
+    font-size: 0.99rem;
+    color: var(--navy);
+    font-family: 'Montserrat', sans-serif;
+}
+
+.skills-text {
+    font-size: 1rem;
+    line-height: 2.0;
+    text-align: justify;
+    color: #F5F5F5;
+    margin-top: 20px;
+}
+
+.highlight {
+    color: var(--navy);
+    font-weight: 400;
+}
+
+
+/* ---------- SKILLS PAGE SPECIFIC STYLES ---------- */
+#tech {
+    background-color: var(--bg-dark);
+}
+
+.myimages-row {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    margin-top: 40px;
+    flex-wrap: wrap; /* Allows images to wrap on smaller screens */
+}
+
+.myimages {
+    width: 180px;
+    height: 180px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 4px solid var(--navy);
+    box-shadow: 0 0 15px rgba(110, 243, 165, 0.4);
+    transition: transform 0.3s ease;
+}
+
+.myimages:hover {
+    transform: scale(1.08);
+}
+
+/* ---------- PROJECTS PAGE SPECIFIC STYLES ---------- */
+.role-btn {
+    background-color: var(--navy);
+    color: #2D2E32;
+    border: none;
+    padding: 12px 35px;
+    border-radius: 8px;
+    font-size: 1rem;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 500;
+    cursor: pointer;
+    transition: transform 0.2s ease, background-color 0.3s ease;
+    text-decoration: none;
+    display: inline-block;
+    margin: 10px;
+}
+
+.role-btn:hover {
+    background-color: #57d68b;
+    transform: scale(1.05);
+}
+
+/* ---------- EDUCATION PAGE SPECIFIC STYLES ---------- */
+#education {
+    background-color: var(--bg);
+}
+.skills-text {
+    font-size: 1rem;
+    line-height: 2.0;
+    text-align: justify;
+    color: #F5F5F5;
+    margin-top: 20px;
+}
+
+/* ---------- STYLES FOR THE NEW TECH PAGE ---------- */
+
+#tech {
+    background-color: #5F9EA0;
+}
+
+/* Subtitle style */
+#tech .subtitle {
+    max-width: 600px;
+    margin-bottom: 50px;
+    font-size: 1.2rem;
+}
+
+/* Grid container for the cards */
+.tech-grid {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap; /* Allows cards to wrap to the next line on smaller screens */
+    gap: 30px; /* Space between cards */
+    width: 100%;
+    max-width: 1000px;
+}
+
+/* Individual card styling */
+.tech-card {
+    background-color: var(--bg);
+    border-radius: 10px;
+    padding: 30px;
+    width: 280px;
+    text-align: center;
+    border-bottom: 4px solid transparent; /* A placeholder for the hover effect */
+    transition: transform 0.3s ease, border-bottom-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* The hover effect */
+.tech-card:hover {
+    transform: translateY(-10px); /* Lifts the card up slightly */
+    border-bottom-color: var(--navy); /* Adds the navy accent border */
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.3);
+}
+
+/* Styling for the icons */
+.tech-card i {
+    font-size: 4rem; /* Makes icons large */
+    color: var(--navy);
+    margin-bottom: 20px;
+}
+
+/* Styling for the card title */
+.tech-card h3 {
+    color: #ffffff;
+    font-size: 1.4rem;
+    margin-bottom: 10px;
+}
+
+/* Styling for the card description */
+.tech-card p {
+    font-size: 0.95rem;
+    line-height: 1.6;
+    color: var(--text-light);
+}
+/* ---------- STYLES FOR THE NEW PROJECTS PAGE ---------- */
+
+#projects {
+    background-color: var(--bg);
+}
+
+/* Subtitle for the section */
+#projects .subtitle {
+    max-width: 600px;
+    margin-bottom: 50px;
+    font-size: 1.2rem;
+}
+
+/* Grid container for project cards */
+.project-grid {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 30px;
+    width: 100%;
+    max-width: 1200px;
+}
+
+/* Individual project card */
+.project-card {
+    background-color: var(--bg-dark);
+    border-radius: 10px;
+    width: 350px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+    overflow: hidden; /* Ensures the image corners are rounded */
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.project-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 30px rgba(110, 243, 165, 0.2);
+}
+
+/* Project image container */
+.project-image {
+    width: 100%;
+    height: 200px;
+    overflow: hidden;
+}
+
+.project-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* This makes the image cover the area without distortion */
+}
+
+/* Container for text content */
+.project-content {
+    padding: 25px;
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1; /* Allows the content to fill the card height */
+    text-align: left;
+}
+
+.project-content h3 {
+    color: var(--navy);
+    font-size: 1.5rem;
+    margin-bottom: 10px;
+}
+
+.project-content p {
+    font-size: 0.95rem;
+    line-height: 1.6;
+    flex-grow: 1; /* Pushes the tags and links to the bottom */
+}
+
+/* Container for technology tags */
+.tech-tags {
+    margin: 20px 0 15px;
+}
+
+.tech-tag {
+    background-color: var(--bg);
+    color: var(--navy);
+    padding: 4px 10px;
+    border-radius: 5px;
+    font-size: 0.8rem;
+    font-weight: 500;
+    display: inline-block;
+    margin: 4px 4px 4px 0;
+}
+
+/* Links for code/demo */
+.project-links {
+    margin-top: auto; /* Pushes links to the very bottom of the card */
+}
+
+.project-btn {
+    background-color: var(--navy);
+    color: var(--bg-dark);
+    padding: 8px 18px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: 600;
+    margin-right: 10px;
+    transition: background-color 0.3s ease;
+}
+
+.project-btn:hover {
+    background-color: #ffffff;
+}
+
+/* Style for disabled buttons (when no live demo is available) */
+.project-btn.disabled {
+    background-color: #4a4b50;
+    color: var(--text-light);
+    cursor: not-allowed;
+}
+
+.project-btn.disabled:hover {
+    background-color: #4a4b50;
+}
